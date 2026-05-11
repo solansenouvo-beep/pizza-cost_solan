@@ -1,4 +1,4 @@
-game.splash("Welcome to the Giuessepe recapi pizzaria")
+game.splash("Welcome to the Giuessepe's pizzaria")
 let diameter = game.askForNumber("How big will the diameter be in inches")
 let rent_price = 1
 let labour_price = 0.75
